@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BookFinder helps you discover books, explore categories and save your favourite reads.">
+  <title>BookFinder | Discover Your Next Read</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+
+  <header class="header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">BookFinder</a>
+
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#favorites">My Favourites</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <h1>Discover Your Next Favourite Book</h1>
+      <p>Search, explore and find books you'll love.</p>
+
+      <form id="search-form" class="search-form">
+        <input
+          type="search"
+          id="search-input"
+          placeholder="Search by book title or author..."
+          aria-label="Search books"
+          required
+        >
+        <button type="submit">Search</button>
+      </form>
+    </section>
+
+    <section class="categories-section" id="categories">
+      <h2>Explore Categories</h2>
+      <div id="category-list" class="category-list">
+        <button type="button" class="category-btn" data-category="Fiction">Fiction</button>
+        <button type="button" class="category-btn" data-category="History">History</button>
+        <button type="button" class="category-btn" data-category="Education">Education</button>
+        <button type="button" class="category-btn" data-category="Science">Science</button>
+      </div>
+    </section>
+
+    <section class="books-section" id="books">
+      <h2 id="results-heading">Discover Books</h2>
+
+      <p id="message" role="status" aria-live="polite"></p>
+
+      <div id="book-results" class="book-grid">
+        <!-- Books will appear here -->
+      </div>
+
+      <button type="button" id="load-more" class="load-more" hidden>
+        Load More
+      </button>
+    </section>
+
+    <section class="favorites-section" id="favorites">
+      <h2>My Favourite Books</h2>
+      <div id="favorite-books" class="book-grid">
+        <!-- Favourite books will appear here -->
+      </div>
+    </section>
+
+  </main>
+
+  <dialog id="book-details-dialog" class="book-dialog">
+    <div class="dialog-content">
+      <button type="button" id="close-details" class="close-details" aria-label="Close details">&times;</button>
+      <div id="book-details-content"></div>
+    </div>
+  </dialog>
+  <footer>
+    <p>&copy; 2026 BookFinder. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
